@@ -4,6 +4,13 @@
 
 A CMOS inverter was drawn in Cadence Virtuoso and simulated. The schematic shows a PMOS pull-up and an NMOS pull-down connected to form the inverter, with `vin` as the input and `vout` as the output. The supply and input high level shown are 1.2 V.
 
+## Technology and devices
+
+- Technology: GPDK045 (45 nm)
+- PMOS: `gp45pmos1vt`
+- NMOS: `gp45nmos1vt`
+- Supply voltage: 1.2 V
+
 ## Schematic
 
 ![CMOS inverter schematic](images/schematic.png)
